@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "name": "Guitar Chords and lyrics",
+    "slug": "Guitar-Chords",
+    "version": "9.0.2",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "bundleIdentifier": "com.moekaung.guitarlyrics",
+      "buildNumber": "1.0.0",
+      "supportsTablet": true
+    },
+    "android": {
+      "googleServicesFile": "./google-services.json",
+      "package": "com.moekaung.guitarlyrics",
+      "versionCode": 9,
+      "permissions":[],
+      "config": {
+        "googleMobileAdsAppId": "ca-app-pub-6762509980018216~3230927404"
+      }
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  },
+  "assetBundlePatterns": ["assets/*"]
+}
